@@ -1,0 +1,10 @@
+data
+node_modules
+.dockerignore
+.env
+.gitignore
+.prettierrc
+compose.yaml
+Dockerfile
+README.md
+tsconfig.json
