@@ -4,7 +4,7 @@ import { downloadAndExtractGeoLite } from "./downloader.js";
 import maxmind, { Reader } from "maxmind";
 import type { CountryResponse } from "maxmind";
 
-const PORT = 3000;
+const PORT = 80;
 const DATA_DIR = path.join(process.cwd(), "data");
 const DB_PATH = path.join(DATA_DIR, "GeoLite2-Country.mmdb");
 
